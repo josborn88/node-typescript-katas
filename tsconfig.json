@@ -1,0 +1,20 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "es2022",
+    "types": ["node"],
+    "rootDir": "./katas",
+    "outDir": "./dist",
+    "allowJs": true,
+    "checkJs": false,
+    "rewriteRelativeImportExtensions": true,
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true
+  },
+  "include": ["katas/**/*.ts", "katas/**/*.js"],
+  "exclude": ["dist", "node_modules", "katas/**/*.test.js"]
+}
